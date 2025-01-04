@@ -87,7 +87,7 @@ public class UserService {
             foundUser.getCart().add(cartItem);
             return userRepository.save(foundUser);
         }
-        return null;
+        return foundUser;
     }
 
     // get cart
